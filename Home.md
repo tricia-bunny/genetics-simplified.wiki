@@ -7,4 +7,6 @@ This is a collection of all pages
 * Bob the Fish
 * Sikell 'The Boys' the Fish
 * Kale the Fish
+## Mineral Valley
+* [Köyden Kyda](https://github.com/tricia-bunny/genetics-simplified/wiki/Köyden_Kyda/)
 # And more!
