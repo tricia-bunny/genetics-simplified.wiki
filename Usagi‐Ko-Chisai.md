@@ -1,16 +1,16 @@
 Usagi-Ko Chisai is a female fish that is pale hazel with ice blue eyes and white fins.
 #### Stats
-Strength: 
-Intelligence: 
-Agility: 
-Charisma: 
-Instinct: 
-Homeland: Skyfish Coast
-Mother: Tanuki Chisai
-Father: Neko Chisai
-Sibling(s): Kitsune-Ko Chisai
-Relationships: Akuma Kelp(Friend), Sukoshi Nyanko(Partner)
-Alliances: 
+Strength:   
+Intelligence:   
+Agility:   
+Charisma:   
+Instinct:   
+Homeland: Skyfish Coast  
+Mother: Tanuki Chisai  
+Father: Neko Chisai  
+Sibling(s): Kitsune-Ko Chisai  
+Relationships: Akuma Kelp(Friend), Sukoshi Nyanko(Partner)  
+Alliances:  
 #### Description
 Usagi-Ko is a quiet fish, the last living fish of the long-reviled Chisai tribe. She is a Sorceress and can perform some sorcery.
 ##### Childhood
