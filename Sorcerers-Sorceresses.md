@@ -1,2 +1,0 @@
-**Sorcerers** and **Sorceresses** are people who use sorcery. The first sorceress was **Lumineux Ashe**, a young woman living in Ignia whose life became disrupted when her secret research was found. Her birth name, Layla Ashe, is no longer used, and Lumineux now wanders the world as the first and longest-lived user of sorcery.
-Sorcery is just the combined use of three kinds of special magic. The first of these is **Chisian Spellwork**. This was mostly used by the Chisai tribe as a gift from the gods.
