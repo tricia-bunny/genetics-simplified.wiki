@@ -9,7 +9,7 @@ Homeland: Mineral Valley
 Mother: Ultima the Fish  
 Father: Astrolight Kyda  
 Sibling(s): Evda Kyda, Rengi Kyda  
-Relationships: Iodine the Fish(Friend), Dab the Fish(General), Andesite Kelp(Friend), Shard the Fish(Conspiracy Partner)  
+Relationships: Iodine the Fish(Friend), Dab the Fish(General), Andesite Kelp(Friend), Shard the Fish(Conspiracy Partner), Ji'Xiang Pendragon(Disciple)  
 Alliances: Shard the Fish, Dab the Fish, Andesite Kelp  
 #### Description
 Köyden is a cunning fish whose tactics in battle are very hard to counter. She is very smart, and usually teams up with one or more fish to achieve her goals. She is very good at bribery.
@@ -25,4 +25,4 @@ Köyden was fed up with all this. After telling Iodine about her plan, she decid
 In Dabdom, Köyden played along with the act, pretending to be Dab's loyal general. But secretly, she and Shard were planning to overthrow Dab and take Fishland as their own.  
 At Dab and Beryllium's wedding, Köyden watched from the sidelines as Beryllium stabbed a dagger into Dab's body. She watched as Yay, Hope, Iodine, and many more fish came crashing down, in pursuit of Dab.  
 Then it was Köyden's turn to play. She leapt from the sidelines to protect Beryllium and Dab from the onslaught, but was cornered by Hope, who opened a large gash in her flank. Iodine took Hope's dagger, and the two fish struggled to get the dagger.  
-And then another twilight fish with soft gray eyes came into the fray. She disarmed both fish, and then she healed Köyden with her fishcromancy. This was Agatha, the strongest Fishcromancer in Fishland.  
+And then another twilight fish with soft gray eyes came into the fray. She disarmed both fish, and then she healed Köyden with her fishcromancy. This was Agatha, the strongest Fishcromancer in Fishland. 
