@@ -12,6 +12,6 @@ Siblings: None
 Relationships: Ji'Shuang Chisai(Foster Mother), Köyden Kyda(Master), Dab the Fish(King), Hope the Fish(Friend)
 #### Description
 Ji'Xiang is stubborn, playful, and sometimes quite annoying. He rarely reveals his serious side, preferring to goof around while still being the strongest of the Kydian Recruits. Ji'Xiang is in the Kydian Legion of the Dabdom Army. He may or may not be shipped with Hope. (wink wink)  
-Though Ji'Xiang has not yet become a full sorcerer, he can manipulate 'Floof' - invisible irritants - by the use of Chisaian Sorcery.
+Though Ji'Xiang has not yet become a full sorcerer, he can manipulate 'Floof' - invisible irritants - by the use of Chisian Sorcery.
 ##### Childhood
 Ji'Xiang was one of the few who escaped Skyfish Coast before the Chisai tribe was wiped out. Under the protection of his foster mother Ji'Shuang, he grew into an ambitious young lad.
