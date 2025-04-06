@@ -1,5 +1,4 @@
 Köyden Kyda is a female fish, twilight with sky blue fins and mint green eyes.  
-![image](https://github.com/tricia-bunny/genetics-simplified/assets/78567781/c15de9e1-c8c9-45a1-89e5-c61dd6e7c155)
 #### Stats
 Strength: 16  
 Intelligence: 36  
