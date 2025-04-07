@@ -1,4 +1,4 @@
-Hope the Fish is a male fish. He is pale orange with carmine fins and sky blue eyes.
+Hope the Fish is a male fish. He is pale orange with carmine fins and sky-blue eyes.
 #### Stats
 Strength: 19  
 Intelligence: 9  
@@ -9,7 +9,7 @@ Homeland: Peach Springs
 Mother: Shif the Fish  
 Father: Unknown  
 Siblings: None  
-Relationships: Kale the Fish(Foster Sibling and Friend), Fidget the Fish(Foster Mother), Bob the Fish(Foster Father), Ji'Xiang Pendragon(Friend)  
+Relationships: Kale the Fish(Foster Sibling and Friend), Fidget the Fish(Foster Mother), Bob the Fish(Foster Father), [Ji'Xiang Pendragon](https://github.com/tricia-bunny/genetics-simplified/wiki/Ji'Xiang-Pendragon)(Friend)  
 Alliances: Tuple the Fish, Kale the Fish, Andesite Kelp
 #### Description
 Hope is a fish who is heady and strong. He is powerful in battle and sometimes undefeatable, but he usually gets in disagreements with his peers and companions. He may or may not be shipped with Ji'Xiang Pendragon. (wink wink)
