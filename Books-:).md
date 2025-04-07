@@ -39,3 +39,15 @@ _Grain Flatlands_ by Sakura Laurel
 _Mineral Valley_ by Sakura Laurel  
 _Blossom_ by Sakura Laurel  
 _Astatine Hills_ by Sakura Laurel  
+## Canfic
+### Story
+#### _To Turn Your Back on This World_
+Starring Vivo Shade
+#### _The Gift of Revenge_
+Starring Köyden Kyda, Usagi-Ko Chisai, Lumineux Ashe, Glace Étincelle, Agatha Kyda
+### Short Story
+#### _The Other Side of the Mesa_
+Starring Akuma Kelp
+### Comic
+#### _Cherry Blossoms Upon Silk_
+Starring Skylon Shade, Dab the Fish, Hope the Fish
