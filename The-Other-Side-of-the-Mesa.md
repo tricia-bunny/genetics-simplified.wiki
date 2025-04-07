@@ -1,4 +1,4 @@
-_Canfic by tricia-bunny_
+_Canfic by tricia-bunny_  
 Akuma watched from the sidelines as Köyden gestured for Beryllium to come forward. Hope had asked for her to come to the wedding, and she did.  
 And then just as Dab leaned in for the kiss, jagged iron cut through the folds in Dab's expensive tuxedo thingy. Crimson spurted from the open gash. Akuma ran, sprinting away to the exterior palace.  
 A few minutes later, a sharp whistle cut through the hovering silence. Akuma ran towards the sound to find a twilight fish with imperial violet fins. As soon as the fish saw Akuma, though, she jumped into a current, swimming away.  
