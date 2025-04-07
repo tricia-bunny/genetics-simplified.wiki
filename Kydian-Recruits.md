@@ -1,6 +1,6 @@
 The Kydian Recruits are 24 people recruited into the Dabdom Army and taught by Köyden Kyda, Shard the Fish, Andesite Kelp, Transience Io, and Dab the Fish. 
-### Köyden Kyda's group
-Ji'Xiang Pendragon _of Skyfish Coast_  
+### [Köyden Kyda](https://github.com/tricia-bunny/genetics-simplified/wiki/Köyden_Kyda/)'s group
+[Ji'Xiang Pendragon](https://github.com/tricia-bunny/genetics-simplified/wiki/Ji'Xiang-Pendragon) _of Skyfish Coast_  
 Sheryl Fishh _of Grain Flatlands_  
 Vivo Shade _of Kelp Ridge_  
 Vermillion Mint _of Peak Depths_  
