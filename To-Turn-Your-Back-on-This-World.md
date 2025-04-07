@@ -1,0 +1,7 @@
+_Canfic by tricia-bunny_
+## Chapter I
+"You are now in the Dabdom Army. After you undergo sufficient training, you will be placed in a position depending on your abilities. But first, you will be split into five groups." the imposing general said as she gestured for the others to come forth. "First- with me: Ji'Xiang Pendragon, Sheryl Fishh, Vivo Shade, Vermillion Mint, and Trophy Gold. With Shard: Obedience Erie, Tranquility Erie, Alto Blade, Medal Gold, and Wren Birch. With Andesite: Cheryl Fishh--"  
+    An anguished howl suddenly arose from the crowd. "No- why??!! Why did you have to separate me and Sheryl? WHY???!!!" one of the recruits, presumably Cheryl Fishh, screamed. Vivo rolled her eyes. _Such incompetence._  
+The general cleared her throat and shot down a piercing glare, then continued. "As I said - with Andesite: Cheryl Fishh, Skylark Io, Chirp Birch, Diamond Yan, and Anna the Fish. With Transience: Amira Kelp, Reiko Tangen, Reiyu Qi, Ruby Yan, and Proxima Glister. Finally, with Dab: Liuqin Mao, Eve Brush, Preludio Sharp, and Crimson Mint. You may now join your respective group leaders."  
+    Vivo boredly walked towards her group leader, looking around at her new groupmates. _Weaklings._ she thought as she observed each and every move of theirs, for even the smallest twitch of hand can show the difference between a newcomer and a true master.  
+    
