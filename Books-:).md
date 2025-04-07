@@ -1,11 +1,12 @@
 ## Fiction
 ### Historical Fiction
-_A Night in the Blazing Flames_ by Enka Chi  
-_Hidden Formula from Memories Long-Gone_ by Enka Chi  
+#### _A Night in the Blazing Flames_ by Enka Chi  
+#### _Hidden Formula from Memories Long-Gone_ by Enka Chi  
 _Forbidden Dreams of the Future_ by Enka Chi  
 _Light Amidst the Glowering Shadows_ by Enka Chi  
 _Skyfish Tales_ by GUI the Fish  
 _Call to Immortality_ by Saralina Kelp  
+_Messenger of the Divine_ by Kita Flint
 ### Fantasy
 _Secrets Within the Sea-Glass Sands_ by Kita Flint  
 _Another Starlit Step_ by Legato Shade  
