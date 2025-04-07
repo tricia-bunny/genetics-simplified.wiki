@@ -15,4 +15,15 @@ Ki stepped out into the soaking rain, cold penetrating every pore of his sensiti
   
 "Ki!" Cindy yelled, pushing open the door. "The kids are waiting!"  
     The cold water slipped down Cindy's face, wet with both tears and rain, as she watched her husband and another woman, kissing in the middle of the pouring rain.  
-    Cindy stayed there, watching in silent despair, for a long time.
+    Cindy stayed there, watching in silent despair, for a long time.  
+  
+## An excerpt from "Messenger of the Divine" by Kita Flint, Author
+"Princess Layla--"  
+"I know what you want, Cristan. And I want something else!"  
+The princess of Ignia turned around and marched away, and as Cristan watched her departing shadow, he felt a feeling jolt at his very being, a thought to perhaps... want something more?  
+No, he wouldn't let his beloved leave him again. Even if it took thirty years, even if he would too have long since become old - he would make the princess his. No matter how she tried to run from him, it was he who had the power, he who could track her every move and step. And sooner or later, they would be together, happy for an eternity frozen forever in time.  
+Cristan dropped to the ground, heaving, as the princess vanished entirely into the distance. 'Layla, come back!' he shouted, an inhuman desire scraping at his soul as he pushed himself off the snowy ground and ran.  
+He ran faster than he had ever run before, but somehow the princess always managed to evade him though she was slower. Beastly fury empowered his lunging steps as that primal desire ate away at him from within, and somewhere deep inside that snow-topped forest, Layla put a vial to her frosty lips. Her eyes glazed over and she toppled to the ground as Cristan's eyes, no longer human, filled with a rage-filled yearning, a hunger for what was rightfully his turning his movements frantic.  
+The guards on duty that night said that the only thing they found in the forest was the lifeless body of Prince Cristan of Frost, and beside him was a vial adorned with crimson lipstick. On it was a symbol that all of them recognized.  
+"Luminite..?"  
+  
