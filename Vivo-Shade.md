@@ -5,6 +5,7 @@ Intelligence:
 Agility:   
 Charisma:   
 Instinct:   
+Weapon: Spear  
 Homeland: Kelp Ridge  
 Mother: Unknown  
 Father: Unknown  
