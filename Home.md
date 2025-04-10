@@ -10,7 +10,9 @@ This is a collection of all pages:
 ## Mineral Valley
 * [Köyden Kyda](https://github.com/tricia-bunny/genetics-simplified/wiki/K%C3%B6yden-Kyda)
 ## Kelp Ridge
-[Skylon Shade](https://github.com/tricia-bunny/genetics-simplified/wiki/Skylon-Shade)
-[Arco the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Arco-the-Fish)
-[Pizzicato the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Pizzicato-the-Fish)
+[Skylon Shade](https://github.com/tricia-bunny/genetics-simplified/wiki/Skylon-Shade)  
+[Arco the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Arco-the-Fish)  
+[Pizzicato the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Pizzicato-the-Fish)  
+[Vivo Shade](https://github.com/tricia-bunny/genetics-simplified/wiki/Vivo-Shade)  
+
 # And more!
