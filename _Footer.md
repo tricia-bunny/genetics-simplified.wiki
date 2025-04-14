@@ -1,1 +1,2 @@
-_[Home](https://github.com/tricia-bunny/genetics-simplified/wiki)_
+#### [Home](https://github.com/tricia-bunny/genetics-simplified/wiki)
+### Characters
