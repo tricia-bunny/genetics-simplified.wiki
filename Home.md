@@ -14,7 +14,8 @@ This is a collection of all pages:
 ## Mineral Valley
 * [Köyden Kyda](https://github.com/tricia-bunny/genetics-simplified/wiki/K%C3%B6yden-Kyda)
 * [Andesite Kelp](https://github.com/tricia-bunny/genetics-simplified/wiki/Andesite-Kelp)
-* [Akuma Kelp](https://github.com/tricia-bunny/genetics-simplified/wiki/Akuma-Kelp)  
+* [Akuma Kelp](https://github.com/tricia-bunny/genetics-simplified/wiki/Akuma-Kelp) 
+* [Agatha Kyda](https://github.com/tricia-bunny/genetics-simplified/wiki/Agatha-Kyda) 
 
 ## Kelp Ridge
 * [Skylon Shade](https://github.com/tricia-bunny/genetics-simplified/wiki/Skylon-Shade)
@@ -44,5 +45,9 @@ This is a collection of all pages:
 * [Shif the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Shif-the-Fish)
 * [Radius Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Radius-Polygon)
 * [Triangle Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Triangle-Polygon)
+
+## Frost
+* [Glace Étincelle](https://github.com/tricia-bunny/genetics-simplified/wiki/Glace-Étincelle)
+* [Transience Io](https://github.com/tricia-bunny/genetics-simplified/wiki/Transience-Io)
 
 # And more!
