@@ -5,11 +5,14 @@
 **Jun 22, 3002** - Hope the Fish born  
 **Sep 9, 3002** - Kelp Ridge taken over by Dabdom  
 **Sep 10, 3002** - Shif the Fish killed by Dabdom guards, Yay the Fish escapes  
+**Aug 14, 3009** - Fish the Fish and Pi the Fish born
+**Mar 2, 3010** - Bennett Burp born  
 **Dec 20, 3020** - Kydian Recruits recruited   
-**Apr 1, 3021** - Originally supposed to be the date of First Peach Springs Battle  
 **Mar 1, 3022** - First Peach Springs Battle  
-**Mar 4, 3022** - Hope the Fish ascends to position of Leader  
+**Mar 4, 3022** - Hope the Fish ascends to the position of Leader  
 **Aug 16, 3022** - Skylon Shade forges alliance with Dab the Fish  
 **Feb 28, 3023** - Ji'Xiang Pendragon captured by Peach Springs  
 **Mar 1, 3023** - Ji'Xiang Pendragon escapes with the help of Bennett Burp  
+**Mar 22, 3023** - Originally supposed to be the date of the Second Peach Springs Battle  
+**Mar 1, 3024** - Second Peach Springs Battle
 
