@@ -2,7 +2,7 @@ The Kydian Recruits are 24 people recruited into the Dabdom Army and taught by K
 ### [Köyden Kyda](https://github.com/tricia-bunny/genetics-simplified/wiki/Köyden_Kyda/)'s group
 [Ji'Xiang Pendragon](https://github.com/tricia-bunny/genetics-simplified/wiki/Ji'Xiang-Pendragon) _of Skyfish Coast_  
 Sheryl Fishh _of Grain Flatlands_  
-Vivo Shade _of Kelp Ridge_  
+[Vivo Shade](https://github.com/tricia-bunny/genetics-simplified/wiki/Vivo-Shade) _of Kelp Ridge_  
 Vermillion Mint _of Peak Depths_  
 Trophy Gold _of Sandy Plains_  
 ### Shard the Fish's group
