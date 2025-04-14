@@ -38,4 +38,11 @@ This is a collection of all pages:
 ## Carrot Highlands
 * [Dan Han](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Han)
 * [Dan Hai](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Hai)
+
+## Dabdom
+* [Dab the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Dab-the-Fish)
+* [Shif the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Shif-the-Fish)
+* [Radius Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Radius-Polygon)
+* [Triangle Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Triangle-Polygon)
+
 # And more!
