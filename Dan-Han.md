@@ -7,7 +7,7 @@ Charisma:
 Instinct:   
 Weapon: Claymore  
 Homeland: Carrot Highlands  
-Birthday: Unknown(Note: She was 11 when KR was taken over)  
+Birthday: Oct 21, 2991  
 Mother: Unknown  
 Father: Unknown  
 Sibling(s): [Dan Hai](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Hai)  
@@ -16,4 +16,4 @@ Alliances:
 #### Description
 Han is a spirited and risk-seeking adventurer who decided to stray from the traditional practice of farming. She harbors a strong hate of Dab and his rule. 
 ##### Childhood
-Han grew up alongside her brother Hai. She ran off at the age of 12 and tried to join the Rebellion, but was caught by [Andesite Kelp](https://github.com/tricia-bunny/genetics-simplified/wiki/Andesite-Kelp) and forced into the Dabdom Army. 
+Han grew up alongside her twin brother Hai. She ran off at the age of 12 and tried to join the Rebellion, but was caught by [Andesite Kelp](https://github.com/tricia-bunny/genetics-simplified/wiki/Andesite-Kelp) and forced into the Dabdom Army. 
