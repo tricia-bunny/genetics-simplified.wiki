@@ -48,6 +48,8 @@ Starring Köyden Kyda, Usagi-Ko Chisai, Lumineux Ashe, Glace Étincelle, Agatha 
 ### Short Story
 #### _The Other Side of the Mesa_
 Starring Akuma Kelp
+#### _Fallen Swan_
+Starring Cygnet Cardinal
 ### Comic
 #### _Cherry Blossoms Upon Silk_
 Starring Skylon Shade, Dab the Fish, Hope the Fish
