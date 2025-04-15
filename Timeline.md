@@ -13,6 +13,7 @@
 **Aug 16, 3027** - Skylon Shade forges alliance with Dab the Fish  
 **Feb 28, 3028** - Ji'Xiang Pendragon captured by Peach Springs  
 **Mar 1, 3028** - Ji'Xiang Pendragon escapes with the help of Bennett Burp  
+**Mar 3, 3028** - Hope the Fish sets out on his journey  
 **Mar 22, 3028** - Originally supposed to be the date of the Second Peach Springs Battle  
-**Mar 1, 3029** - Second Peach Springs Battle
-
+**Feb 22, 3029** - Hope the Fish returns  
+**Mar 1, 3029** - Second Peach Springs Battle  
