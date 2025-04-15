@@ -1,4 +1,4 @@
-Transience Io is a male fish that is pale hazel with opal-colored eyes and hazel-pink fins.
+Transience Io is a male fish that is pale azure with carmine eyes and light blue-gray fins.
 #### Stats
 Strength:   
 Intelligence:   
