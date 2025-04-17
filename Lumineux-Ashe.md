@@ -1,4 +1,4 @@
-Lumineux Ashe is a female fish that is ____ with ____ eyes and ____ fins.
+Lumineux Ashe is a female fish that is blue-gray with carmine eyes and silver-white fins.
 #### Stats
 Strength:   
 Intelligence:   
