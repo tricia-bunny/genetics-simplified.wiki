@@ -23,3 +23,6 @@
 
 #### Frost
 [Glace Étincelle](https://github.com/tricia-bunny/genetics-simplified/wiki/Glace-Étincelle) · [Transience Io](https://github.com/tricia-bunny/genetics-simplified/wiki/Transience-Io)
+
+#### Ignia
+[Lumineux Ashe](https://github.com/tricia-bunny/genetics-simplified/wiki/Lumineux-Ashe)
