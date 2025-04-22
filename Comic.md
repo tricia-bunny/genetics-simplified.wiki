@@ -55,8 +55,18 @@ Dab’s mutations are now a hairsbreadth from Shif’s prone body. SHIF: “Yay�
 Yay takes one last longing glance at his friend.  
 Yay takes off to the exit.  
 Yay is now running across the plain.   
-In Yay’s hand, is the necklace that Shif once wore. YAY: “Shif…”  
+In Yay’s hand is the necklace that Shif once wore. YAY: “Shif…”  
 Shif’s crystal necklace charm cracks and dims.  
-It opens on a hinge, revealing a small clear orb the size of a fish’s eye.  
+It opens on a hinge, revealing a small, clear orb the size of a fish’s eye.  
   
-## Chapter I - 
+## Chapter I - Wish Upon Uncaring Stars
+Hope clutches a crystal shard in his hand tightly, eyes closed.  
+He stares at the shard, and memories of faces unknown float reflected in the crystal. HOPE: "Tuple... Carrot... Sys... _Mother_..."  
+Hope gently sets the shard down onto a table and walks out of the tent.  
+He sees Kale, who waves. KALE: "Hey, Hope!"  
+Hope stays staring emo'ly at the floor and completely ignores Kale as he walks toward the Great Rock. Kale looks at him, hurt.  
+Stepping onto the Great Rock, Hope sighs.  
+HOPE: "Fish of Peach Springs!"  
+HOPE: "We have cowered under the tyrannical rule of Dab for far too long. Today, we will no longer!"  
+Hope raises a fist in the air. HOPE: "We will rise and be strong. And we will raze his empire to the ground!"  
+CROWD: "YES!"  
