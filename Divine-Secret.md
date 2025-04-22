@@ -15,3 +15,16 @@ Every region, when created, is bestowed the burden of protecting a Divine Secret
 **Echo Caverns** - Enlightened Torch  
 **Coral Shallows** -   
 **Cloud Mountains** - Featherfall Cloud-Piercer  
+
+        ||  
+      ::||::  
+    ::::||:  
+ :::::::::::::::  
+::::::@@@@@::::::  
+:::::@@@@@@@:::::  
+:::::@@@@@@@:::::  
+:::::@@@@@@@:::::  
+::::::@@@@@::::::  
+ :::::::::::::::  
+    :::::::::  
+        |  
