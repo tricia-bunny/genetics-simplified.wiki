@@ -4,7 +4,7 @@ Every region, when created, is bestowed the burden of protecting a Divine Secret
 **Frost** - Neverblooming Seed  
 **Mineral Valley** -   
 **Sea-Glass Cliffs** - Kaleidoscopic Shard  
-**Astatine Hills** - Everglade Eternity
+**Astatine Hills** - Everglade Eternity  
 **Carrot Highlands** - Grass-Crested Crown  
 **Peak Depths** -   
 **Starfish Bluff** -   
