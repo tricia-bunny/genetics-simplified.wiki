@@ -1,20 +1,22 @@
 Every region, when created, is bestowed the burden of protecting a Divine Secret, which, when found, can provide special power.   
-**Blossom** - Branch of Petalfall  
-**Ignia** - Vision for Illumination  
-**Frost** - Neverblooming Seed  
+**Blossom** - Branch of Petalfall   
+**Ignia** - Vision for Illumination (Held by Lumineux Ashe)  
+**Frost** - Neverblooming Seed (Held by Glace Étincelle)  
 **Mineral Valley** -   
-**Sea-Glass Cliffs** - Kaleidoscopic Shard  
+**Sea-Glass Cliffs** - Kaleidoscopic Shard (Held by Paradisea Reverie)  
 **Astatine Hills** - Everglade Eternity  
 **Carrot Highlands** - Grass-Crested Crown  
 **Peak Depths** -   
 **Starfish Bluff** -   
 **Skyfish Coast** - Transcended Perfection  
 **Kelp Ridge** -   
-**Grain Flatlands** -   
+**Grain Flatlands** -  (Held by Sakura Laurel)  
 **Sandy Plains** -   
 **Echo Caverns** - Enlightened Torch  
 **Coral Shallows** -   
 **Cloud Mountains** - Featherfall Cloud-Piercer  
+**Peach Springs** - Memoria Crystalstar (Held by Hope the Fish)  
+**Dabdom** - Perfection Delirium  
 
              ||  
            ::||::  
