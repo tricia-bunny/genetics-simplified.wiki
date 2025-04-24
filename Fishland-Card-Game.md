@@ -13,7 +13,8 @@ The winner of the game is the other person!
 
 ## Cards:
 There are currently no cards in the Virtual Database.  
-Format: NAME (ATK|HP|CHARISMA) [SYMBOLS]  
+Character Card Format: NAME (ATK|HP|CHARISMA) [SYMBOLS] ^RARITY^  
+Special Card Format: NAME - ABILITY (STATS) [SYMBOLS] ^RARITY^  
 ### Fire Cards
 Akuma Kelp (668|2122|572) [Chisai]  
 Charfire Kelp (682|7120|336)  
@@ -40,8 +41,24 @@ Columbine Rose (639|1702|6223)
 Shard the Fish (1|1310|228) [Intelligence|Scheme]  
 ### Earth Cards
 Lumineux Ashe (109|5040|3331) [Fishcromancy|Echo|Scheme]  
+Arborea Cardinal (102|3637|726) [Echo|Fishcromancy]  
+Celeste Equinox (0|1206|778) [Fishcromancy]  
+Andesite Kelp (263|1363|363) [Intelligence|Scheme]  
+Evda Kyda (6293|1370|212)  
 Skyfall Shade (92|1988|474) [Echo]  
 Peach Skye (336|6079|682)  
 Fidget the Fish (441|1620|720)  
+Fish the Fish (628|1929|63)  
+Kale the Fish (334|1629|1024)  
+Shif the Fish (192|1780|299) [Intelligence]  
 Arco Viola (480|1337|282)  
 Pizzicato Viola (360|1682|120) [Intelligence]  
+### Celestial Cards
+Honesty - Can only be defeated by a card that has a symbol, but that symbol is not {Scheme}. If win, draw 3 cards instead of 1.  
+Fishcromancy - Is defeated only when a card with the {Fishcromancy} mark comes. (5527|0|0) ^Heroic^  
+Tripwire - Can only be defeated by a card with the {Intelligence} symbol. ^Rare^  
+The Path of Chisai - Can only be defeated by a card with the symbol {Chisai}. ^Uncommon^  
+Echo - Can only be defeated by a card with the {Echo} symbol. ^Rare^  
+Homeland - Can only be defeated by a card NOT accompanied by an Artifact. ^Common^  
+Luminite Staff - Can only be defeated when a card with any symbol comes. ^Common^  
+Warp - If opponent's card is Rare, Heroic, or Common, you win. Switch hands with opponent. ^Rare^  
