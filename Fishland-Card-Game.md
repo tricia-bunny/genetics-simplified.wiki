@@ -40,3 +40,8 @@ Columbine Rose (639|1702|6223)
 Shard the Fish (1|1310|228) [Intelligence|Scheme]  
 ### Earth Cards
 Lumineux Ashe (109|5040|3331) [Fishcromancy|Echo|Scheme]  
+Skyfall Shade (92|1988|474) [Echo]  
+Peach Skye (336|6079|682)  
+Fidget the Fish (441|1620|720)  
+Arco Viola (480|1337|282)  
+Pizzicato Viola (360|1682|120) [Intelligence]  
