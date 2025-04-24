@@ -50,6 +50,8 @@ Starring Köyden Kyda, Usagi-Ko Chisai, Lumineux Ashe, Glace Étincelle, Agatha 
 Starring Akuma Kelp
 #### _Fallen Swan_
 Starring Cygnet Cardinal
+#### _Ashen Divinity_
+Starring Lumineux Ashe
 ### Comic
 #### _Cherry Blossoms Upon Silk_
 Starring Skylon Shade, Dab the Fish, Hope the Fish
