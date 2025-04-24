@@ -19,6 +19,7 @@ Akuma Kelp (668|2122|572) [Chisai]
 Charfire Kelp (682|7120|336)  
 Cinder Kelp (26|1300|268)  
 Turbulence Kelp (0|3631|102) [Fishcromancy]  
+Agatha Kyda (4184|786|7843) [Fishcromancy]  
 Köyden Kyda (7260|1102|124) [Scheme]  
 Rengi Kyda (5369|1029|626) [Scheme]  
 Radius Polygon (228|1319|328)  
@@ -31,6 +32,7 @@ Yay the Fish (0|2080|726) [Fishcromancy]
 Cygnet Cardinal (75|10260|726)  
 Kitsune-Ko Chisai (82|1668|879) [Chisai]  
 Usagi-Ko Chisai (92|1768|863) [Fishcromancy|Chisai]  
+Glace Étincelle (277|2892|702) [Fishcromancy|Intelligence]  
 Triangle Polygon (392|1319|227)  
 Aquarius Reverie (237|1092|140)  
 Endurance Reverie (68|3162|297)  
