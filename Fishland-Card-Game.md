@@ -27,3 +27,10 @@ Eclipse Shade (332|1608|928) [Echo]
 Valentine Skye (310|168|768082)  
 Pi the Fish (337|1922|193)  
 Yay the Fish (0|2080|726) [Fishcromancy]  
+### Water Cards
+Cygnet Cardinal (75|10260|726)  
+Kitsune-Ko Chisai (82|1668|879) [Chisai]  
+Usagi-Ko Chisai (92|1768|863) [Fishcromancy|Chisai]  
+Triangle Polygon (392|1319|227)  
+Endurance Reverie (68|3162|297)  
+Shard the Fish (1|1310|228) [Intelligence|Scheme]  
