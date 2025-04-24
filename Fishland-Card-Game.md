@@ -32,5 +32,9 @@ Cygnet Cardinal (75|10260|726)
 Kitsune-Ko Chisai (82|1668|879) [Chisai]  
 Usagi-Ko Chisai (92|1768|863) [Fishcromancy|Chisai]  
 Triangle Polygon (392|1319|227)  
+Aquarius Reverie (237|1092|140)  
 Endurance Reverie (68|3162|297)  
+Columbine Rose (639|1702|6223)  
 Shard the Fish (1|1310|228) [Intelligence|Scheme]  
+### Earth Cards
+Lumineux Ashe (109|5040|3331) [Fishcromancy|Echo|Scheme]  
