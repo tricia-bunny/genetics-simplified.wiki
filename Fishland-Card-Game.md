@@ -13,16 +13,17 @@ The winner of the game is the other person!
 
 ## Cards:
 There are currently no cards in the Virtual Database.  
+Format: NAME (ATK|HP|CHARISMA) [SYMBOLS]  
 ### Fire Cards
-Akuma Kelp (668|2122|572)  
+Akuma Kelp (668|2122|572) [Chisai]  
 Charfire Kelp (682|7120|336)  
 Cinder Kelp (26|1300|268)  
-Turbulence Kelp (0|3631|102)  
-Köyden Kyda (7260|1102|124)  
-Rengi Kyda (5369|1029|626)  
+Turbulence Kelp (0|3631|102) [Fishcromancy]  
+Köyden Kyda (7260|1102|124) [Scheme]  
+Rengi Kyda (5369|1029|626) [Scheme]  
 Radius Polygon (228|1319|328)  
 Libra Reverie (137|1733|328)  
-Eclipse Shade (332|1608|928)  
+Eclipse Shade (332|1608|928) [Echo]  
 Valentine Skye (310|168|768082)  
 Pi the Fish (337|1922|193)  
-Yay the Fish (0|2080|726)  
+Yay the Fish (0|2080|726) [Fishcromancy]  
