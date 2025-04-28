@@ -43,11 +43,16 @@ This is a collection of all pages:
 ## Dabdom
 * [Dab the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Dab-the-Fish)
 * [Shif the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Shif-the-Fish)
+* [Stab the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Stab-the-Fish)
 * [Radius Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Radius-Polygon)
 * [Triangle Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Triangle-Polygon)
 
 ## Frost
 * [Glace Étincelle](https://github.com/tricia-bunny/genetics-simplified/wiki/Glace-Étincelle)
 * [Transience Io](https://github.com/tricia-bunny/genetics-simplified/wiki/Transience-Io)
+
+## Sky Shore
+* [Celeste Equinox](https://github.com/tricia-bunny/genetics-simplified/wiki/Celeste-Equinox)
+* [Kairi Solstice](https://github.com/tricia-bunny/genetics-simplified/wiki/Kairi-Solstice)
 
 # And more!
