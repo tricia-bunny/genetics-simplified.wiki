@@ -15,6 +15,7 @@ Every region, when created, is bestowed the burden of protecting a Divine Secret
 **Echo Caverns** - Enlightened Torch  
 **Coral Shallows** -   
 **Cloud Mountains** - Featherfall Cloud-Piercer  
+**Sky Shore** - Dragonfire Amulet  
 **Peach Springs** - Memoria Crystalstar (Held by Hope the Fish)  
 **Dabdom** - Perfection Delirium  
 
