@@ -1,5 +1,4 @@
-Kairi Solstice is a male fish that is __ with __ eyes and __ fins.
-#### Stats
+Kairi Solstice is a male fish that is red with blue eyes and yellow fins.
 Strength:   
 Intelligence:   
 Agility:   
