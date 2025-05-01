@@ -1,4 +1,4 @@
-Celeste Equinox is a female fish that is __ with __ eyes and __ fins.
+Celeste Equinox is a female fish that is silver with violet eyes and violet fins.
 #### Stats
 Strength: 5  
 Intelligence: 19  
