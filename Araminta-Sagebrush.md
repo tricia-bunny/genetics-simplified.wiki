@@ -14,7 +14,7 @@ Sibling(s):
 Relationships:  
 Alliances:   
 #### Description
-Araminta is a dreamy and imaginative fish. She yearns for a place where there is [mint everywhere](https://google.com).
+Araminta is a dreamy and imaginative fish. She yearns for a place where there is mint everywhere. She stars in the short story [Mint Everywhere](https://google.com).  
 ##### Childhood
 Araminta grew up in the mintless plateaus of Carrot Highlands. 
 
