@@ -16,7 +16,7 @@
 [Axis Skye](https://github.com/tricia-bunny/genetics-simplified/wiki/Axis-Skye) · [Arch Skye](https://github.com/tricia-bunny/genetics-simplified/wiki/Arch-Skye) · [Cygnet Cardinal](https://github.com/tricia-bunny/genetics-simplified/wiki/Cygnet-Cardinal)
 
 #### Carrot Highlands
-[Dan Han](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Han) · [Dan Hai](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Hai)
+[Dan Han](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Han) · [Dan Hai](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Hai) · [Araminta Sagebrush](https://github.com/tricia-bunny/genetics-simplified/wiki/Araminta-Sagebrush)
 
 #### Dabdom
 [Dab the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Dab-the-Fish) · [Shif the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Shif-the-Fish) · [Radius Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Radius-Polygon) · [Triangle Polygon](https://github.com/tricia-bunny/genetics-simplified/wiki/Triangle-Polygon)
