@@ -52,6 +52,8 @@ Starring Akuma Kelp
 Starring Cygnet Cardinal
 #### _Ashen Divinity_
 Starring Lumineux Ashe
+#### _Mint Everywhere_
+Starring Araminta Sagebrush
 ### Comic
 #### _Cherry Blossoms Upon Silk_
 Starring Skylon Shade, Dab the Fish, Hope the Fish
