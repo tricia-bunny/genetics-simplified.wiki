@@ -1,3 +1,6 @@
 _Canfic by tricia-bunny_  
   
-Atop the towering cliffs of Peak Depths stood a girl about thirteen of age. From there, she overlooked the entire Fishland- but still no mint was in sight. Depressed, she slunk down the weary trail and perched herself on a flat rock
+Atop the towering cliffs of Peak Depths stood a girl about sixteen of age. From there, she overlooked the entire Fishland- but still no mint was in sight. Depressed, she slunk down the weary trail and perched herself on a flat rock. For her, no mint meant no hope, no happiness-- but there was still a slim chance of mint to be found.  
+When she was still a child, her mother would tell her stories. Fantasies of brilliant sea-glass waves, of flowing arcs of amber grain, and of an island far off the coast of Skyfish Coast.  
+'What's on that island?' the young girl would ask her mother every time, and every time her mother would reply, 'Nobody knows. Perhaps you will be the one to discover that secret!'  
+As 
