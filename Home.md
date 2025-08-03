@@ -39,6 +39,7 @@ This is a collection of all pages:
 ## Carrot Highlands
 * [Dan Han](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Han)
 * [Dan Hai](https://github.com/tricia-bunny/genetics-simplified/wiki/Dan-Hai)
+* [Araminta Sagebrush](https://github.com/tricia-bunny/genetics-simplified/wiki/Araminta-Sagebrush)
 
 ## Dabdom
 * [Dab the Fish](https://github.com/tricia-bunny/genetics-simplified/wiki/Dab-the-Fish)
