@@ -15,4 +15,7 @@ Yes, it was mint.
 The lapping waves around Araminta's lonely boat grew darker, pulling her deeper, and the last thing the girl saw before vanishing into the vast ocean was a faint glimmer of the paradise she had longed for.  
   
 Araminta blinked awake to the sight of a clear blue sky, grass tickling her pale arms. She was lying beneath a large oak tree that seemed to be even taller than the redwoods of her homeland. The crisp melody of birdsong rang through the rustling leaves, providing a lovely sense of serenity and peace. Beside her was an imposing but homely statue of a cloaked goddess (Author Note: Venti does look female, right?) with feathered wings.  
+The strange place that Araminta had landed in did not seem like an island. Grass stretched for as far as Araminta could see, sprinkled by trees and cliffs and myriad flowers.  
+And... mint?  
+
 
