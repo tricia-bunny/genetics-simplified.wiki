@@ -10,7 +10,7 @@ Homeland: Mineral Valley
 Mother: Ultima the Fish  
 Father: Astrolight Kyda  
 Sibling(s): Evda Kyda, Rengi Kyda  
-Relationships: [Iodine the Fish](Iodine-the-Fish)(Friend), Dab the Fish(General), Andesite Kelp(Friend), Shard the Fish(Conspiracy Partner), Ji'Xiang Pendragon(Disciple)  
+Relationships: [Iodine the Fish](Iodine-the-Fish)(Friend), [Dab the Fish](Dab-the-Fish)(General), [Andesite Kelp](Andesite-Kelp)(Friend), [Shard the Fish](Shard-the-Fish)(Conspiracy Partner), [Ji'Xiang Pendragon](Ji'Xiang-Pendragon)(Disciple)  
 Alliances: Shard the Fish, Dab the Fish, Andesite Kelp  
 #### Description
 Köyden is a cunning fish whose tactics in battle are very hard to counter. She is very smart, and usually teams up with one or more fish to achieve her goals. She is very good at bribery.
