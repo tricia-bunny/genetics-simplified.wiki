@@ -11,7 +11,7 @@ Birthday: Unknown
 Mother: Unknown  
 Father: Unknown  
 Sibling(s): None  
-Relationships: [Kairi Solstice](https://github.com/tricia-bunny/genetics-simplified/wiki/Kairi-Solstice)(Friend)  
+Relationships: [Kairi Ao](https://github.com/tricia-bunny/genetics-simplified/wiki/Kairi-Ao)(Friend)  
 Alliances: [Akuma Kelp](https://github.com/tricia-bunny/genetics-simplified/wiki/Akuma-Kelp)   
 #### Description
 Celeste lalala.
