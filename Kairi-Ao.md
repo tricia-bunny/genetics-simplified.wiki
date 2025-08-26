@@ -1,4 +1,4 @@
-Kairi Solstice is a male fish that is red with blue eyes and yellow fins.  
+Kairi Ao is a male fish that is red with blue eyes and yellow fins.  
 Strength:   
 Intelligence:   
 Agility:   
