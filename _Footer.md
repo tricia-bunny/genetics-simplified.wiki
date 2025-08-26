@@ -28,4 +28,4 @@
 [Lumineux Ashe](https://github.com/tricia-bunny/genetics-simplified/wiki/Lumineux-Ashe)
 
 #### Sky Shore
-[Celeste Equinox](https://github.com/tricia-bunny/genetics-simplified/wiki/Celeste-Equinox) · [Kairi Solstice](https://github.com/tricia-bunny/genetics-simplified/wiki/Kairi-Solstice)
+[Celeste Equinox](https://github.com/tricia-bunny/genetics-simplified/wiki/Celeste-Equinox) · [Kairi Ao](https://github.com/tricia-bunny/genetics-simplified/wiki/Kairi-Ao)
