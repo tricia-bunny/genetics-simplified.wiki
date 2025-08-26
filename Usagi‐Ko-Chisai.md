@@ -1,4 +1,4 @@
-Usagi-Ko Chisai is a female fish that is pale hazel with ice-blue eyes and white fins.
+Usagi-Ko Chisai is a female fish that is pale hazel with ice-blue eyes and white-and-black fins.
 #### Stats
 Strength:   
 Intelligence:   
