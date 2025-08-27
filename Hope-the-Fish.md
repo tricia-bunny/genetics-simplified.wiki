@@ -6,7 +6,7 @@ Agility: 17
 Charisma: 16  
 Instinct: 7  
 Homeland: Peach Springs  
-Birthday: Jun 22, 3002  
+Birthday: Nov 28, 3002  
 Mother: Shif the Fish  
 Father: Unknown  
 Siblings: None  
