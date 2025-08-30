@@ -7,7 +7,7 @@ Every region, when created, is bestowed the burden of protecting a Divine Secret
 **Astatine Hills** - Everglade Eternity (Once held by Astris Reverie, now lost)  
 **Carrot Highlands** - Grass-Crested Crown  
 **Peak Depths** -   
-**Starfish Bluff** - Moonswept Reverie   
+**Starfish Bluff** - Moonswept Reverie (Held by Fermata Nazomeita)   
 **Skyfish Coast** - Transcended Perfection  
 **Kelp Ridge** -   
 **Grain Flatlands** -  (Held by Sakura Laurel)  
