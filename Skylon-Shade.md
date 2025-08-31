@@ -6,6 +6,7 @@ Agility:
 Charisma:   
 Instinct:   
 Homeland: Kelp Ridge  
+Birthday: April 7th
 Mother: Unknown  
 Father: Unknown  
 Sibling(s): Eclipse Shade, Skyfall Shade, Vivo Shade, Legato Shade  
