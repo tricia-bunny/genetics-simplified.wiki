@@ -7,6 +7,7 @@ Charisma:
 Instinct:   
 Weapon: Bow  
 Homeland: Frost  
+Birthday: February 28
 Mother: Unknown  
 Father: Unknown  
 Sibling(s): None  
