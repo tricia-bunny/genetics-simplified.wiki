@@ -54,6 +54,8 @@ Starring Cygnet Cardinal
 Starring Lumineux Ashe
 #### _Mint Everywhere_
 Starring Araminta Sagebrush
+#### _Lament to a Lingering Emptiness_
+Starring Willow Dawn, Akasha Dawn
 ### Comic
 #### _Cherry Blossoms Upon Silk_
 Starring Skylon Shade, Dab the Fish, Hope the Fish
