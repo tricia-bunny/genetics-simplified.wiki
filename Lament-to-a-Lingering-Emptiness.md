@@ -28,10 +28,10 @@ _canfic by tricia-bunny_
   
 **ii**  
  Two pairs of expectant eyes looked up at Akasha. Two bright voices, uttering the same sincere plea.  
- 'Akasha, can we go adventure now?~~'  
+ 'Akasha, can we go adventure now?~'  
  Technically, Rime, at thirteen, was already cleared to adventure, but Willow, at fifteen, wasn't. That, to Willow, was the supreme disgrace, and both he and Rime set it upon themselves to get Willow cleared to adventure.  
  'No, Willow, you cannot. It's not safe.'  
- Two years of living in the clan had given Willow an attitude.'Hmph. Even Rime can go, and he's two years younger than me! C'mon, Akasha, pleeeeeaaseeeeee?~~'  
+ Two years of living in the clan had given Willow an attitude.'Hmph. Even Rime can go, and he's two years younger than me! C'mon, Akasha, pleeeeeaaseeeeee?~'  
  'You haven't completed your combat courses. What if my sister decides to ambush you?'  
  'Well then we'd be dead meat even if he _did_ finish his combat courses,' quipped Rime. Akasha gave him a disapproving glare.  
 
