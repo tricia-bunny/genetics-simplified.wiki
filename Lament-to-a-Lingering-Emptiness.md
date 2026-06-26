@@ -33,7 +33,49 @@ _canfic by tricia-bunny_
  'No, Willow, you cannot. It's not safe.'  
  Two years of living in the clan had given Willow an attitude.'Hmph. Even Rime can go, and he's two years younger than me! C'mon, Akasha, pleeeeeaaseeeeee?\~\~'  
  'You haven't completed your combat courses. What if my sister decides to ambush you?'  
- 'Well then we'd be dead meat even if he _did_ finish his combat courses,' quipped Rime. Akasha gave him a disapproving glare.  
+ 'Well then we'd be dead meat even if he _did_ finish his combat courses,' quipped Rime. Akasha gave him a disapproving glare and sighed, 'She- at least the Zeptis I knew- wouldn't do that. The most she'd send for two kids would be a single armed fighter, and _if_ both of you finished your combat courses, you'd be able to beat that.'  
+ A semblance of longing arose on Akasha's face for a second, then it was gone.  
+ 'I'm going to clear up some confusion with Peach Springs for a sec. Don't go running off into the mountains.'  
+ With that, Akasha left. When his footsteps had all but vanished into the distance, Rime snuck a mischievous grin at Willow. 'Hey, now the old man's gone, we can go adventuring!'  
+ At the exit of the Willow Clan campground stood a guard.  
+ 'Uh, that might be a problem,' remarked Rime.  
+ 'Tell me something I don't know,' Willow replied. 'C'mon, I brought bribes. Sorya loves carrot chews.'  
+ Rime's eyes went wide when he saw the bulging pouch of carrot chews in his friend's hand. 'How did you sneak that past Marina? She's usually really strict.'  
+ A light smirk tugged at the corners of Willow's mouth. 'Heh, let's just say I bribed Marina too...'  
+ As the two boys approached the exit, Sorya greeted them. 'Hey, Rime and Willow! Where are y'all going?'  
+ 'Outside.' Willow handed the pouch of carrot chews to Sorya. 'Don't tell Akasha. He's gonna be real mad.'  
+ Sorya's gaze flitted from the approximate direction of Akasha to the pouch of carrot chews and back. Then she took the pouch, stuffed it into her pocket, and waved them off. 'Be careful. Don't get hurt, alright? Promise?'  
+ 'Of course, Sorya!'  
+ Their silhouettes faded into the morning snow, blending in with the white and the brown and the gray. Sorya put a hand in her pocket, guiltily reminding herself of what she had just done.  
+  
+  
+**iii**
+ 'Good that you thought of bribing Sorya, Willow.' The fresh snow crunched under their heavy footsteps as they trod into the mountain valley. 'Where should we go?'  
+ 'Hmm,' Willow said as he unfurled a map, 'Let's see. Snow II camp- let's not go there; Fern Clan camp- not that either; the foothills- that's no fun... ooh! I know.'  
+ 'What's the plan?'  
+ 'We'll go... to the Jagged Slopes!'  
+ Rime paused in his steps. 'What?! But it's really dangerous there! The Dabdom Army is there! What if we die?'  
+ 'Hehe.' An ominous grin appeared on Willow's face. 'We won't die. I'll make sure of it.'  
+ As the two headed downward, they came upon another boy sitting on a rock, seemingly similar in age to them both. What he wore was reminiscent of an earlier empire, and a singular, tiny braid crept from his black-silver hair. 'Why are you here?' the boy asked, subtly green eyes raised to observe. 'You shouldn't be here.'  
+ Willow's eyes narrowed. 'Who are you to say that? How old are you?'  
+ 'Fourt--' he had barely any time to answer before he was interrupted by Willow again. 'FOURTEEN?! I'm older than you! I should be telling YOU not to be here!'  
+ The boy sighed, a depressed sigh unfitting for a fourteen-year-old. 'Well. Guess you want to die, then.'  
+ Infuriated, Willow opened his mouth to scream back a retort, but Rime quickly clamped a hand over his mouth. 'That's my friend. He's a bit short-tempered.'  
+ 'Shufh uff!' Willow tried to say, uselessly trying to pull Rime's hand away from his mouth. 'Fymfh, shof toffnff!'  
+ 'I'm Rime, and he's Willow. We're from the Willow Clan. What about you? What's your name?'  
+ He closed his eyes for a second before answering, as if he was recalling something. 'Xie.'  
+ 'Well, nice to meet you!\~' Rime grinned. 'Where are you from?'  
+ Xie's eyes widened slightly, like he was surprised at something Rime'd said. 'Me... I come from a... I don't remember. There's a lot of things I don't remember.'  
+ 'Hm,' remarked Rime, contemplating his words. 'That's interesting. Willow here doesn't know where he's from either.'  
+ 'Feft fuh hanfs uhf mfff!' garbled Willow, finally pulling Rime's hand off his mouth. 'Shut up, Rime! What if he's one of Akasha's sister's spies?'  
+ Rime looked a little sheepish. 'Oh. Okay then, Xie, are you one of Akasha's sister's spies?'  
+ 'Nope,' replied Xie without a moment's delay.  
+ 'Oh fish, you're so stupid, Rime!' Willow said, affectionately scolding his friend. 'Of course he wouldn't tell you if he was one of her spies!'  
+
+
+
+
+
 
 
 
