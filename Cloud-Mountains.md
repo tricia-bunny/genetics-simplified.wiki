@@ -1,1 +1,1 @@
-Cloud Mountains is a vast mountain range, composed of snow and rock. Sometime in the early 2nd Millennium, it was under the rule of the warlord Bu'ran Shade, but then he mysteriously disappeared, leaving his nation in chaos. Clans formed from this chaos.
+Cloud Mountains is a vast mountain range, composed of snow and rock. Sometime in the early 2nd Millennium, it was under the rule of the Dawnlight Empire led by warlord Bu'ran Shade, but then he mysteriously disappeared, leaving his nation in chaos. Clans formed from this chaos.
