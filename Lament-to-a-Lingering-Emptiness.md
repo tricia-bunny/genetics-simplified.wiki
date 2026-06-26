@@ -71,6 +71,17 @@ _canfic by tricia-bunny_
  Rime looked a little sheepish. 'Oh. Okay then, Xie, are you one of Akasha's sister's spies?'  
  'Nope,' replied Xie without a moment's delay.  
  'Oh fish, you're so stupid, Rime!' Willow said, affectionately scolding his friend. 'Of course he wouldn't tell you if he was one of her spies!'  
+ Rime nodded thoughtfully. 'Yeah. That's true. Anyways, Xie, what were you saying about dying?'  
+ 'I don't really know. But it's like there's a mini-me in my head trying to help me remember, but I can't hear him very well. He said something about the Jagged Slopes, some sort of divine polearm. I don't know, but this mini-me is always right. So I'm here to warn you.'  
+ 'That's just a load of nonsense!' retorted Willow. 'How could there be voices in your head? You must be going insane!'  
+ Xie shrugged. 'Eh. If you really want to go, then go. I'm not responsible for what you do to yourself.'  
+ 'Yeah, Rime, let's get out of here.'  
+ 'That wasn't a good idea,' said the voice inside Xie's head.  
+ Internally, Xie murmured back, 'And what if it wasn't?'  
+  
+  
+**iv**  
+
 
 
 
