@@ -49,7 +49,7 @@ _canfic by tricia-bunny_
  Their silhouettes faded into the morning snow, blending in with the white and the brown and the gray. Sorya put a hand in her pocket, guiltily reminding herself of what she had just done.  
   
   
-**iii**
+**iii**  
  'Good that you thought of bribing Sorya, Willow.' The fresh snow crunched under their heavy footsteps as they trod into the mountain valley. 'Where should we go?'  
  'Hmm,' Willow said as he unfurled a map, 'Let's see. Snow II camp- let's not go there; Fern Clan camp- not that either; the foothills- that's no fun... ooh! I know.'  
  'What's the plan?'  
